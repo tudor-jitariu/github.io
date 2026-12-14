@@ -26,6 +26,9 @@ function media(t) {
 // To add a new type later, add one more line here.
 const bodyRenderers = {
   text:  (t) => heading(t) + paragraph(t.body),
+  education: (t) => heading(t) + t.entries.map((entry) =>
+    `<span class="education-entry"><strong>${esc(entry.label)}</strong>, ${esc(entry.text)}</span>`
+  ).join(""),
   image: (t) => heading(t) + paragraph(t.caption),
   video: (t) => heading(t) + paragraph(t.caption),
   quote: (t) => `<p class="quote">${esc(t.body)}</p>`,

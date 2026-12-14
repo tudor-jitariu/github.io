@@ -23,8 +23,8 @@
   --gap: 20px;
 
   /* Fonts */
-  --font-heading: "Newsreader", Georgia, serif;
-  --font-body: "DM Sans", system-ui, sans-serif;
+  --font-heading: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+  --font-body: "Avenir Next", Avenir, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -70,7 +70,7 @@ button:focus-visible, a:focus-visible {
 .site-header h1 {
   margin: 0;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 700;
   font-size: clamp(2rem, 5vw, 2.8rem);
   letter-spacing: -0.02em;
 }
@@ -90,6 +90,7 @@ button:focus-visible, a:focus-visible {
   cursor: pointer;
   font-family: var(--font-body);
   font-size: 1rem;
+  font-weight: 400;
   transition: background 0.2s, color 0.2s;
 }
 
@@ -110,14 +111,14 @@ button:focus-visible, a:focus-visible {
   margin: 0;
   font-family: var(--font-heading);
   font-size: 2.4rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 
 .banner-sub {
   margin: 8px 0 0;
   font-size: 1.1rem;
-  color: var(--muted);
+  color: #000000;
 }
 
 /* Filter buttons */
@@ -220,12 +221,17 @@ button:focus-visible, a:focus-visible {
 .body h2 {
   margin: 0 0 6px;
   font-family: var(--font-heading);
-  font-weight: 600;
+  font-weight: 700;
   font-size: 1.25rem;
   line-height: 1.25;
 }
 
 .body p { margin: 0; }
+
+.education-entry {
+  display: block;
+  margin-top: 6px;
+}
 
 .tile-tag {
   display: inline-block;
@@ -250,7 +256,7 @@ button:focus-visible, a:focus-visible {
 .stat-value {
   font-family: var(--font-heading);
   font-size: 2.4rem;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: -0.02em;
 }
 

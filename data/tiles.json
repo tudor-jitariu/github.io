@@ -11,8 +11,8 @@
   { "id": "tile-004", "type": "quote", "categories": ["about-me"],
     "body": "A line that you like to live by.", "color": "blush" },
 
-  { "id": "tile-005", "type": "link", "categories": ["work"], "title": "LinkedIn",
-    "label": "Connect with me", "url": "https://www.linkedin.com/in/your-profile", "color": "peach" },
+  { "id": "tile-005", "type": "link", "categories": ["work"], "title": "Find me on LinkedIn",
+    "label": "Open my profile", "url": "https://www.linkedin.com/in/tudor-jitariu/", "color": "peach" },
 
   { "id": "tile-006", "type": "image", "categories": ["running"], "title": "Race day",
     "caption": "Finish line feeling.", "ratio": "1/1" },
@@ -29,8 +29,8 @@
   { "id": "tile-010", "type": "text", "categories": ["work"], "title": "Project one",
     "body": "What it was, what you did, and what happened as a result." },
 
-  { "id": "tile-011", "type": "text", "categories": ["running"], "title": "Next goal",
-    "body": "Run a Half-Marathon Trail Run in Transylvania", "color": "butter" },
+  { "id": "tile-011", "type": "text", "categories": ["running"], "title": "Next Running Goal",
+    "body": "Run the Half Marathon Trail Event In Transylvania in 2027", "color": "butter" },
 
   { "id": "tile-012", "type": "link", "categories": ["work"], "title": "Something I wrote",
     "label": "Read the article", "url": "https://example.com", "color": "peach" },
@@ -41,8 +41,12 @@
   { "id": "tile-014", "type": "image", "categories": ["travel"], "title": "Travel",
     "caption": "Where was this?", "ratio": "4/5" },
 
-  { "id": "tile-015", "type": "text", "categories": ["work"], "title": "Education",
-    "body": "Architecture PGDiploma (RIBA/ARB Part 3) at Westminster University; Architecture MArch (RIBA/ARB Part 2) at The Bartlett, UCL; Architecture BArch (RIBA/ARB Part 1) at The University of Nottingham.", "color": "sage" },
+  { "id": "tile-015", "type": "education", "categories": ["about-me"], "title": "Education",
+    "entries": [
+      { "label": "Part 3", "text": "Architecture PGDiploma (RIBA/ARB Part 3) at Westminster University" },
+      { "label": "Part 2", "text": "Architecture MArch (RIBA/ARB Part 2) at The Bartlett, UCL" },
+      { "label": "Part 1", "text": "Architecture BArch (RIBA/ARB Part 1) at The University of Nottingham" }
+    ], "color": "sage" },
 
   { "id": "tile-016", "type": "text", "categories": ["interest"], "title": "Hobbies",
     "body": "Running, cooking, photography... whatever fills your weekends." },
@@ -59,8 +63,8 @@
   { "id": "tile-020", "type": "text", "categories": [], "title": "Get in touch",
     "body": "Email me at tudor.jitariu@gmail.com" },
 
-  { "id": "tile-021", "type": "stat", "categories": ["running"], "title": "Half marathon PB",
-    "value": "1:45:00", "color": "butter" },
+  { "id": "tile-021", "type": "stat", "categories": ["running"], "title": "Half-Marathon PB",
+    "value": "1:45:20", "color": "butter" },
       { "id": "tile-022", "type": "text", "categories": ["work"], "title": "Project two",
     "body": "What it was, what you did, and what happened as a result." },
 
@@ -74,7 +78,7 @@
     "body": "Something someone once said to you.", "color": "sage" },
 
   { "id": "tile-026", "type": "stat", "categories": ["running"], "title": "Marathon PB",
-    "value": "0:00:00", "color": "peach" },
+    "value": "4:10:37", "color": "peach" },
 
   { "id": "tile-027", "type": "text", "categories": ["interest"], "title": "Currently listening",
     "body": "An album or podcast, and why.", "color": "blush" },
@@ -89,5 +93,11 @@
     "label": "Forms of Collision", "url": "https://summer2022.bartlettarchucl.com/pg16-forms-of-collision/year5-tudor-jitariu", "color": "sage" },
 
   { "id": "tile-031", "type": "text", "categories": ["running"], "title": "Running Gear",
-    "body": "Shoes, kit and equipment for the miles ahead.", "color": "blush" }
+    "body": "Shoes, kit and equipment for the miles ahead.", "color": "blush" },
+
+  { "id": "tile-032", "type": "stat", "categories": ["running"], "title": "10K PB",
+    "value": "0:44:05", "color": "sage" },
+
+  { "id": "tile-033", "type": "stat", "categories": ["running"], "title": "5K PB",
+    "value": "0:21:20", "color": "peach" }
 ]
